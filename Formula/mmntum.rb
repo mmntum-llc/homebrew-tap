@@ -1,28 +1,28 @@
 class Mmntum < Formula
   desc "MMNTUM operator CLI — integrations tooling and MCP server for AI agents"
   homepage "https://mmntum.ai"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://shiftstack.ai/dl/mmntum/v0.30.0/mmntum_darwin_amd64"
-      sha256 "b888ed846ddf5d8e6d52485cb32a24df6672cdeb70470ec397ab42d57e23b3ea"
+      url "https://shiftstack.ai/dl/mmntum/v0.31.0/mmntum_darwin_amd64"
+      sha256 "9ed35eb80e61cd8522380e279edd7b474b4f5038d93cfba2395098ccc0e8b4fb"
     end
     on_arm do
-      url "https://shiftstack.ai/dl/mmntum/v0.30.0/mmntum_darwin_arm64"
-      sha256 "2ca98c8d35f1bdf93cc6360c8f69820cd4cb6f666a10950a7cf90c127e7cbba3"
+      url "https://shiftstack.ai/dl/mmntum/v0.31.0/mmntum_darwin_arm64"
+      sha256 "cb0e5607693b7769ea2c459a9b492675c05a54e64390498d8f6c7a986f4de0e9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://shiftstack.ai/dl/mmntum/v0.30.0/mmntum_linux_amd64"
-      sha256 "5e284bd7b7081ed96252ac37986c867b075795d978ee250e8e643b235e7bcc63"
+      url "https://shiftstack.ai/dl/mmntum/v0.31.0/mmntum_linux_amd64"
+      sha256 "dd5efbe7bc5db510437e5f9c19d6aae09d66dbcbb106ee6b721e749513302375"
     end
     on_arm do
-      url "https://shiftstack.ai/dl/mmntum/v0.30.0/mmntum_linux_arm64"
-      sha256 "703a958488b78a05ff0563609582af3777418a81fafe7a12d185bed41536cc09"
+      url "https://shiftstack.ai/dl/mmntum/v0.31.0/mmntum_linux_arm64"
+      sha256 "a83bf3cec32987a99c2e799fa5247e3c45eb67bf3a5f41429d606b9e9ae131a2"
     end
   end
 
